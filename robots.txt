@@ -1,0 +1,42 @@
+# robots.txt for LifeStart Birthing Centre
+# This file instructs search engine crawlers on which pages to index
+
+# Allow all crawlers to access the site
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas (if any exist)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Disallow any temporary or backup files
+Disallow: /*.tmp$
+Disallow: /*.bak$
+Disallow: /*.old$
+
+# Prevent crawling of certain directories (if they exist)
+# Disallow: /images/private/
+# Disallow: /includes/
+
+# Set crawl delay to be respectful of server resources
+Crawl-delay: 5
+
+# Specify the sitemap location
+Sitemap: https://your-domain.com/sitemap.xml
+
+# Host directive (optional - helps search engines know the preferred domain)
+# Host: https://www.your-domain.com
+
+# Additional rules for specific bots
+User-agent: Googlebot
+# Give Googlebot a slightly faster crawl rate
+Crawl-delay: 2
+
+User-agent: Bingbot
+Crawl-delay: 5
+
+User-agent: * 
+# Block AI crawlers if desired (optional)
+# Disallow: / 
+# User-agent: GPTBot
+# Disallow: /
